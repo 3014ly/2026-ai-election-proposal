@@ -62,7 +62,7 @@ app.get('/', (c) => {
 <!-- ===== SECTION 1: HERO ===== -->
 <section class="hero" id="hero">
   <div class="hero-bg">
-    <img src="https://www.genspark.ai/api/files/s/Nutfdeuq" alt="AI 네트워크 지도" class="hero-bg-img">
+    <img src="/static/images/hero-bg.jpg" alt="AI 네트워크 지도" class="hero-bg-img">
     <div class="hero-overlay"></div>
   </div>
   <div class="hero-content">
@@ -235,7 +235,7 @@ app.get('/', (c) => {
       <div class="vision-panels">
         <div class="vpanel active" id="vpanel-0">
           <div class="vpanel-img">
-            <img src="https://www.genspark.ai/api/files/s/jn8y4mg4" alt="어르신 돌봄 AI">
+            <img src="/static/images/vision-care.jpg" alt="어르신 돌봄 AI">
           </div>
           <div class="vpanel-content">
             <div class="vpanel-tag">1축 — 사람의 치유</div>
@@ -256,7 +256,7 @@ app.get('/', (c) => {
         </div>
         <div class="vpanel" id="vpanel-1">
           <div class="vpanel-img">
-            <img src="https://www.genspark.ai/api/files/s/87mRRZTb" alt="빈 공간 AI 전환">
+            <img src="/static/images/vision-space.jpg" alt="빈 공간 AI 전환">
           </div>
           <div class="vpanel-content">
             <div class="vpanel-tag">2축 — 공간의 회복</div>
@@ -276,7 +276,7 @@ app.get('/', (c) => {
         </div>
         <div class="vpanel" id="vpanel-2">
           <div class="vpanel-img">
-            <img src="https://www.genspark.ai/api/files/s/G95xzJeJ" alt="인프라 AI 점검">
+            <img src="/static/images/vision-infra.jpg" alt="인프라 AI 점검">
           </div>
           <div class="vpanel-content">
             <div class="vpanel-tag">3축 — 일상의 회복</div>
@@ -315,7 +315,7 @@ app.get('/', (c) => {
 
     <div class="nb-main">
       <div class="nb-concept-img" data-animate>
-        <img src="https://www.genspark.ai/api/files/s/UrkAsE3a" alt="동네두뇌 개념도">
+        <img src="/static/images/nb-concept.jpg" alt="동네두뇌 개념도">
         <div class="nb-img-badge">
           <i class="fas fa-shield-alt"></i>
           개인정보 로컬 처리
@@ -428,7 +428,7 @@ app.get('/', (c) => {
             <div class="md-solution"><i class="fas fa-cog"></i> <strong>솔루션:</strong> AI 인지선별·스마트홈·안부전화·돌봄로봇·거동지원</div>
             <div class="md-effect"><i class="fas fa-chart-line"></i> <strong>기대효과:</strong> 조기발견 +40%, 응급대응 15분→5분</div>
             <div class="md-budget"><i class="fas fa-won-sign"></i> <strong>4년 예산(인구 10만 기준):</strong> 119억</div>
-            <img src="https://www.genspark.ai/api/files/s/jn8y4mg4" alt="어르신 돌봄 AI" class="md-img">
+            <img src="/static/images/vision-care.jpg" alt="어르신 돌봄 AI" class="md-img">
           </div>
         </div>
       </div>
@@ -449,7 +449,7 @@ app.get('/', (c) => {
             <div class="md-solution"><i class="fas fa-cog"></i> <strong>솔루션:</strong> AI 맞춤 학습 튜터·직업훈련·폐교 학습센터</div>
             <div class="md-effect"><i class="fas fa-chart-line"></i> <strong>기대효과:</strong> 사교육비 절감, 디지털 역량 향상</div>
             <div class="md-budget"><i class="fas fa-won-sign"></i> <strong>4년 예산(인구 10만 기준):</strong> 25억</div>
-            <img src="https://www.genspark.ai/api/files/s/FhRpzcph" alt="AI 교육" class="md-img">
+            <img src="/static/images/mod-edu.jpg" alt="AI 교육" class="md-img">
           </div>
         </div>
       </div>
@@ -470,7 +470,7 @@ app.get('/', (c) => {
             <div class="md-solution"><i class="fas fa-cog"></i> <strong>솔루션:</strong> 드론 균열탐지·상수도 AI·구조물 IoT·점검로봇</div>
             <div class="md-effect"><i class="fas fa-chart-line"></i> <strong>기대효과:</strong> 사고 –50%, 점검비용 –60%</div>
             <div class="md-budget"><i class="fas fa-won-sign"></i> <strong>4년 예산(인구 10만 기준):</strong> 80억</div>
-            <img src="https://www.genspark.ai/api/files/s/G95xzJeJ" alt="드론 인프라 점검" class="md-img">
+            <img src="/static/images/vision-infra.jpg" alt="드론 인프라 점검" class="md-img">
           </div>
         </div>
       </div>
@@ -511,7 +511,7 @@ app.get('/', (c) => {
             <div class="md-solution"><i class="fas fa-cog"></i> <strong>솔루션:</strong> 웨어러블 만성질환 모니터링·복약관리·검진 AI</div>
             <div class="md-effect"><i class="fas fa-chart-line"></i> <strong>기대효과:</strong> 응급실 –20%, 복약순응 +30%</div>
             <div class="md-budget"><i class="fas fa-won-sign"></i> <strong>4년 예산(인구 10만 기준):</strong> 24.5억</div>
-            <img src="https://www.genspark.ai/api/files/s/jn8y4mg4" alt="건강 모니터링" class="md-img">
+            <img src="/static/images/vision-care.jpg" alt="건강 모니터링" class="md-img">
           </div>
         </div>
       </div>
@@ -532,7 +532,7 @@ app.get('/', (c) => {
             <div class="md-solution"><i class="fas fa-cog"></i> <strong>솔루션:</strong> 어린이집 AI 안전·긴급돌봄 매칭·발달선별</div>
             <div class="md-effect"><i class="fas fa-chart-line"></i> <strong>기대효과:</strong> 사고 –40%, 대기 3시간→30분</div>
             <div class="md-budget"><i class="fas fa-won-sign"></i> <strong>4년 예산(인구 10만 기준):</strong> 16억</div>
-            <img src="https://www.genspark.ai/api/files/s/KHIuvoiB" alt="아이 안전 모니터링" class="md-img">
+            <img src="/static/images/mod-child.jpg" alt="아이 안전 모니터링" class="md-img">
           </div>
         </div>
       </div>
@@ -553,7 +553,7 @@ app.get('/', (c) => {
             <div class="md-solution"><i class="fas fa-cog"></i> <strong>솔루션:</strong> AI 산불탐지·홍수예측·대피경로 자동생성</div>
             <div class="md-effect"><i class="fas fa-chart-line"></i> <strong>기대효과:</strong> 탐지 정확도 98%, 초기대응 –50%, 인명피해 –30%</div>
             <div class="md-budget"><i class="fas fa-won-sign"></i> <strong>4년 예산(인구 10만 기준):</strong> 48억</div>
-            <img src="https://www.genspark.ai/api/files/s/9794RIvw" alt="산불 AI 탐지" class="md-img">
+            <img src="/static/images/mod-fire.jpg" alt="산불 AI 탐지" class="md-img">
           </div>
         </div>
       </div>
@@ -574,7 +574,7 @@ app.get('/', (c) => {
             <div class="md-solution"><i class="fas fa-cog"></i> <strong>솔루션:</strong> AI 상권분석·수요예측·빈점포 매칭</div>
             <div class="md-effect"><i class="fas fa-chart-line"></i> <strong>기대효과:</strong> 공실 –5%p, 매출 +15%</div>
             <div class="md-budget"><i class="fas fa-won-sign"></i> <strong>4년 예산(인구 10만 기준):</strong> 19억</div>
-            <img src="https://www.genspark.ai/api/files/s/DK43i9NS" alt="AI 상권 분석" class="md-img">
+            <img src="/static/images/nb-concept.jpg" alt="AI 상권 분석" class="md-img">
           </div>
         </div>
       </div>
@@ -595,7 +595,7 @@ app.get('/', (c) => {
             <div class="md-solution"><i class="fas fa-cog"></i> <strong>솔루션:</strong> 농업 AI·귀농 매칭·빈집 플랫폼</div>
             <div class="md-effect"><i class="fas fa-chart-line"></i> <strong>기대효과:</strong> 정착률 →80%, 농업 생산성 +15%</div>
             <div class="md-budget"><i class="fas fa-won-sign"></i> <strong>4년 예산(인구 10만 기준):</strong> 26억</div>
-            <img src="https://www.genspark.ai/api/files/s/MmmP2OjS" alt="귀농귀촌 AI" class="md-img">
+            <img src="/static/images/mod-farm.jpg" alt="귀농귀촌 AI" class="md-img">
           </div>
         </div>
       </div>
