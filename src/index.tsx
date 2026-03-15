@@ -21,7 +21,7 @@ app.get('/', (c) => {
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
-  <link href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css" rel="stylesheet">
+  <link href="/static/fa/css/all.min.css?v=640" rel="stylesheet">
   <link rel="stylesheet" href="/static/style.css">
 </head>
 <body>
@@ -30,8 +30,7 @@ app.get('/', (c) => {
 <nav class="navbar" id="navbar">
   <div class="nav-inner">
     <div class="nav-logo">
-      <span class="logo-badge">AI</span>
-      <span class="logo-text">한국인공지능협회</span>
+      <img src="/static/images/koraia-logo-color.png" alt="한국인공지능협회" class="nav-logo-img">
     </div>
     <ul class="nav-links">
       <li><a href="#crisis">세 가지 위기</a></li>
@@ -131,18 +130,15 @@ app.get('/', (c) => {
         <h3 class="crisis-title">사람이 늙어간다</h3>
         <div class="crisis-stats">
           <div class="cstat">
-            <span class="cstat-num" data-count="1084">0</span>
-            <span class="cstat-unit">만</span>
+            <div class="cstat-value"><span class="cstat-num" data-count="1084">0</span><span class="cstat-unit">만</span></div>
             <p class="cstat-label">65세 이상 인구</p>
           </div>
           <div class="cstat">
-            <span class="cstat-num" data-count="100">0</span>
-            <span class="cstat-unit">만</span>
+            <div class="cstat-value"><span class="cstat-num" data-count="100">0</span><span class="cstat-unit">만</span></div>
             <p class="cstat-label">2026년 치매 환자</p>
           </div>
           <div class="cstat">
-            <span class="cstat-num" data-count="107">0</span>
-            <span class="cstat-unit">명/일</span>
+            <div class="cstat-value"><span class="cstat-num" data-count="107">0</span><span class="cstat-unit">명/일</span></div>
             <p class="cstat-label">고독사 하루 평균</p>
           </div>
         </div>
@@ -156,18 +152,15 @@ app.get('/', (c) => {
         <h3 class="crisis-title">공간이 비어간다</h3>
         <div class="crisis-stats">
           <div class="cstat">
-            <span class="cstat-num" data-count="138">0</span>
-            <span class="cstat-unit">곳</span>
+            <div class="cstat-value"><span class="cstat-num" data-count="138">0</span><span class="cstat-unit">곳</span></div>
             <p class="cstat-label">소멸위험 지역</p>
           </div>
           <div class="cstat">
-            <span class="cstat-num" data-count="500">0</span>
-            <span class="cstat-unit">+개</span>
+            <div class="cstat-value"><span class="cstat-num" data-count="500">0</span><span class="cstat-unit">+개</span></div>
             <p class="cstat-label">노후 산업단지</p>
           </div>
           <div class="cstat">
-            <span class="cstat-num" data-count="376">0</span>
-            <span class="cstat-unit">개</span>
+            <div class="cstat-value"><span class="cstat-num" data-count="376">0</span><span class="cstat-unit">개</span></div>
             <p class="cstat-label">전국 폐교</p>
           </div>
         </div>
@@ -181,18 +174,15 @@ app.get('/', (c) => {
         <h3 class="crisis-title">인프라가 낡아간다</h3>
         <div class="crisis-stats">
           <div class="cstat">
-            <span class="cstat-num" data-count="6825">0</span>
-            <span class="cstat-unit">개</span>
+            <div class="cstat-value"><span class="cstat-num" data-count="6825">0</span><span class="cstat-unit">개</span></div>
             <p class="cstat-label">30년+ 노후 교량</p>
           </div>
           <div class="cstat">
-            <span class="cstat-num" data-count="85000">0</span>
-            <span class="cstat-unit">km</span>
+            <div class="cstat-value"><span class="cstat-num" data-count="85000">0</span><span class="cstat-unit">km</span></div>
             <p class="cstat-label">노후 상수관로</p>
           </div>
           <div class="cstat">
-            <span class="cstat-num" data-count="6900">0</span>
-            <span class="cstat-unit">억/년</span>
+            <div class="cstat-value"><span class="cstat-num" data-count="6900">0</span><span class="cstat-unit">억/년</span></div>
             <p class="cstat-label">상수도 누수 손실</p>
           </div>
         </div>
@@ -307,10 +297,10 @@ app.get('/', (c) => {
 <!-- ===== SECTION 4: NEIGHBORHOOD BRAIN ===== -->
 <section class="nb" id="neighborhood-brain">
   <div class="container">
-    <div class="section-header">
-      <div class="section-tag">핵심 인프라</div>
-      <h2 class="section-title">동네두뇌: <span class="text-accent">228개 지역 AI 중심 인프라</span></h2>
-      <p class="section-desc">개인정보는 동네 밖으로 나가지 않습니다. 에너지도 스스로 만듭니다.</p>
+    <div class="section-header light">
+      <div class="section-tag-light">핵심 인프라</div>
+      <h2 class="section-title-light">동네두뇌: <span class="text-accent-light">228개 지역 AI 중심 인프라</span></h2>
+      <p class="section-desc-light">개인정보는 동네 밖으로 나가지 않습니다. 에너지도 스스로 만듭니다.</p>
     </div>
 
     <div class="nb-main">
@@ -380,24 +370,76 @@ app.get('/', (c) => {
 
     <div class="nb-sizes-title">규모별 투자</div>
     <div class="nb-sizes">
+
       <div class="nb-size-card s-size" data-animate>
-        <div class="size-label">S 규모</div>
+        <div class="size-scale-visual">
+          <svg viewBox="0 0 80 60" xmlns="http://www.w3.org/2000/svg">
+            <rect x="20" y="34" width="40" height="26" fill="rgba(148,163,184,0.15)" rx="2"/>
+            <rect x="28" y="42" width="5" height="18" fill="rgba(100,160,220,0.5)" rx="1"/>
+            <rect x="36" y="42" width="5" height="18" fill="rgba(100,160,220,0.5)" rx="1"/>
+            <rect x="44" y="42" width="5" height="18" fill="rgba(100,160,220,0.5)" rx="1"/>
+            <rect x="22" y="36" width="36" height="2" fill="rgba(148,163,184,0.3)" rx="1"/>
+            <circle cx="40" cy="28" r="4" fill="rgba(100,180,255,0.6)"/>
+            <line x1="40" y1="32" x2="40" y2="34" stroke="rgba(100,180,255,0.4)" stroke-width="1.5"/>
+          </svg>
+        </div>
+        <div class="size-tier">S</div>
+        <div class="size-label">소도시·농촌형</div>
         <div class="size-pop">인구 3만 이하</div>
         <div class="size-budget">12~35억</div>
-        <div class="size-desc">소도시·농촌형</div>
+        <div class="size-modules">컨테이너형 엣지 노드 · 1~2개 모듈</div>
       </div>
+
       <div class="nb-size-card m-size" data-animate>
-        <div class="size-label">M 규모</div>
+        <div class="size-scale-visual">
+          <svg viewBox="0 0 80 60" xmlns="http://www.w3.org/2000/svg">
+            <rect x="10" y="22" width="60" height="38" fill="rgba(148,163,184,0.15)" rx="2"/>
+            <rect x="14" y="30" width="6" height="30" fill="rgba(100,160,220,0.5)" rx="1"/>
+            <rect x="23" y="30" width="6" height="30" fill="rgba(100,160,220,0.5)" rx="1"/>
+            <rect x="32" y="30" width="6" height="30" fill="rgba(100,160,220,0.5)" rx="1"/>
+            <rect x="41" y="30" width="6" height="30" fill="rgba(100,160,220,0.5)" rx="1"/>
+            <rect x="50" y="30" width="6" height="30" fill="rgba(100,160,220,0.5)" rx="1"/>
+            <rect x="59" y="30" width="6" height="30" fill="rgba(100,160,220,0.5)" rx="1"/>
+            <rect x="12" y="24" width="56" height="2" fill="rgba(148,163,184,0.3)" rx="1"/>
+            <rect x="12" y="28" width="56" height="1" fill="rgba(148,163,184,0.2)" rx="1"/>
+            <circle cx="40" cy="14" r="5" fill="rgba(100,180,255,0.6)"/>
+            <line x1="40" y1="19" x2="40" y2="22" stroke="rgba(100,180,255,0.4)" stroke-width="1.5"/>
+          </svg>
+        </div>
+        <div class="size-tier">M</div>
+        <div class="size-label">중소도시형</div>
         <div class="size-pop">인구 3~15만</div>
         <div class="size-budget">45~120억</div>
-        <div class="size-desc">중소도시형</div>
+        <div class="size-modules">전용 건물형 · 3~6개 모듈</div>
       </div>
+
       <div class="nb-size-card l-size" data-animate>
-        <div class="size-label">L 규모</div>
+        <div class="size-scale-visual">
+          <svg viewBox="0 0 80 60" xmlns="http://www.w3.org/2000/svg">
+            <rect x="4" y="8" width="72" height="52" fill="rgba(148,163,184,0.15)" rx="2"/>
+            <rect x="7" y="16" width="7" height="44" fill="rgba(100,160,220,0.55)" rx="1"/>
+            <rect x="17" y="16" width="7" height="44" fill="rgba(100,160,220,0.55)" rx="1"/>
+            <rect x="27" y="16" width="7" height="44" fill="rgba(100,160,220,0.55)" rx="1"/>
+            <rect x="37" y="16" width="7" height="44" fill="rgba(100,160,220,0.55)" rx="1"/>
+            <rect x="47" y="16" width="7" height="44" fill="rgba(100,160,220,0.55)" rx="1"/>
+            <rect x="57" y="16" width="7" height="44" fill="rgba(100,160,220,0.55)" rx="1"/>
+            <rect x="67" y="16" width="7" height="44" fill="rgba(100,160,220,0.55)" rx="1"/>
+            <rect x="6" y="10" width="68" height="2" fill="rgba(148,163,184,0.35)" rx="1"/>
+            <rect x="6" y="14" width="68" height="1" fill="rgba(148,163,184,0.2)" rx="1"/>
+            <rect x="6" y="22" width="68" height="1" fill="rgba(148,163,184,0.15)" rx="1"/>
+            <rect x="6" y="30" width="68" height="1" fill="rgba(148,163,184,0.15)" rx="1"/>
+            <rect x="6" y="38" width="68" height="1" fill="rgba(148,163,184,0.15)" rx="1"/>
+            <circle cx="40" cy="3" r="2" fill="rgba(100,180,255,0.7)"/>
+            <line x1="40" y1="5" x2="40" y2="8" stroke="rgba(100,180,255,0.4)" stroke-width="1.5"/>
+          </svg>
+        </div>
+        <div class="size-tier">L</div>
+        <div class="size-label">대도시형</div>
         <div class="size-pop">인구 15만 이상</div>
         <div class="size-budget">150~400억</div>
-        <div class="size-desc">대도시형</div>
+        <div class="size-modules">하이퍼스케일형 · 7~10개 모듈</div>
       </div>
+
     </div>
   </div>
 </section>
@@ -414,7 +456,7 @@ app.get('/', (c) => {
 
       <div class="module-card" onclick="toggleModule('mod-a')" data-module="A" id="card-a">
         <div class="module-card-header">
-          <div class="module-icon mod-a-color"><i class="fas fa-hands-helping"></i></div>
+          <div class="module-icon mod-a-color"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="20" height="20" fill="white"><path d="M201.5 174.8l55.7 55.8c3.1 3.1 3.1 8.2 0 11.3l-11.3 11.3c-3.1 3.1-8.2 3.1-11.3 0l-55.7-55.8-45.3 45.3c-3.1 3.1-8.2 3.1-11.3 0L111 231.4c-3.1-3.1-3.1-8.2 0-11.3l45.3-45.3-55.8-55.7c-3.1-3.1-3.1-8.2 0-11.3l11.3-11.3c3.1-3.1 8.2-3.1 11.3 0l55.8 55.7 45.3-45.3c3.1-3.1 8.2-3.1 11.3 0l11.3 11.3c3.1 3.1 3.1 8.2 0 11.3l-45.3 45.3zM400 240c0 44.2-35.8 80-80 80-25.1 0-47.4-11.6-62.4-29.8l-23.5 23.5C251.5 331.7 272.9 344 296 344c4.1 0 8.2-.3 12.2-1l-12.2 12.2C292 359.3 288 364.5 288 370.8V400c0 44.2-35.8 80-80 80s-80-35.8-80-80V241.9c-29.1-13-48-42.5-48-75.9 0-46.4 37.6-84 84-84s84 37.6 84 84c0 33.4-18.9 62.9-48 75.9V400c0 26.5 21.5 48 48 48s48-21.5 48-48v-29.3c-19.5-10-32-30.3-32-52.7 0-35.3 28.7-64 64-64s64 28.7 64 64zM164 192c17.7 0 32-14.3 32-32s-14.3-32-32-32-32 14.3-32 32 14.3 32 32 32zm236 160c0-17.7-14.3-32-32-32s-32 14.3-32 32 14.3 32 32 32 32-14.3 32-32z"/></svg></div>
           <div class="module-info">
             <div class="module-code">A</div>
             <div class="module-name">어르신 돌봄</div>
@@ -428,14 +470,14 @@ app.get('/', (c) => {
             <div class="md-solution"><i class="fas fa-cog"></i> <strong>솔루션:</strong> AI 인지선별·스마트홈·안부전화·돌봄로봇·거동지원</div>
             <div class="md-effect"><i class="fas fa-chart-line"></i> <strong>기대효과:</strong> 조기발견 +40%, 응급대응 15분→5분</div>
             <div class="md-budget"><i class="fas fa-won-sign"></i> <strong>4년 예산(인구 10만 기준):</strong> 119억</div>
-            <img src="/static/images/vision-care.jpg" alt="어르신 돌봄 AI" class="md-img">
+            <img src="/static/images/mod-elder-care.jpg" alt="어르신 돌봄 AI" class="md-img">
           </div>
         </div>
       </div>
 
       <div class="module-card" onclick="toggleModule('mod-b')" id="card-b">
         <div class="module-card-header">
-          <div class="module-icon mod-b-color"><i class="fas fa-graduation-cap"></i></div>
+          <div class="module-icon mod-b-color"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 512" width="22" height="18" fill="white"><path d="M320 32c-8.1 0-16.1 1.4-23.7 4.1L15.8 137.4C6.3 140.9 0 149.9 0 160s6.3 19.1 15.8 22.6l57.9 20.9C57.3 229.3 48 259.8 48 291.9l0 28.1c0 28.4-10.8 57.7-22.3 80.8c-6.5 13-0.4 28.4 13.8 33.2l48 16c4.4 1.5 9.1 1.7 13.6 0.6L200 423.6l56.9 20.5c6.9 2.5 14.4 2.5 21.3 0L512 354.3V480c0 17.7 14.3 32 32 32s32-14.3 32-32V344c0-12.2-7-23.3-18-28.6L320 224l204.8-60.4c-1 17.7 8.2 36.5 25.3 44.3l48 16c14.2 4.8 29.7-1.4 36.5-14.2c6.8-12.8 3.2-28.5-8.4-37.5L640 160c0-10.1-6.3-19.1-15.8-22.6L343.7 36.1C336.1 33.4 328.1 32 320 32z"/></svg></div>
           <div class="module-info">
             <div class="module-code">B</div>
             <div class="module-name">교육</div>
@@ -456,7 +498,7 @@ app.get('/', (c) => {
 
       <div class="module-card" onclick="toggleModule('mod-c')" id="card-c">
         <div class="module-card-header">
-          <div class="module-icon mod-c-color"><i class="fas fa-hard-hat"></i></div>
+          <div class="module-icon mod-c-color"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="20" height="20" fill="white"><path d="M256 0c-8.8 0-16 7.2-16 16V160H128V96c0-8.8-7.2-16-16-16s-16 7.2-16 16v96c-35.3 0-64 28.7-64 64v32H0v64H16l16 128H480l16-128H512V256H496V192c0-35.3-28.7-64-64-64V96c0-8.8-7.2-16-16-16s-16 7.2-16 16v64H272V16c0-8.8-7.2-16-16-16z"/></svg></div>
           <div class="module-info">
             <div class="module-code">C</div>
             <div class="module-name">인프라 안전</div>
@@ -477,7 +519,7 @@ app.get('/', (c) => {
 
       <div class="module-card" onclick="toggleModule('mod-d')" id="card-d">
         <div class="module-card-header">
-          <div class="module-icon mod-d-color"><i class="fas fa-brain"></i></div>
+          <div class="module-icon mod-d-color"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="20" height="20" fill="white"><path d="M184 0c30.9 0 56 25.1 56 56V456c0 30.9-25.1 56-56 56-28.9 0-52.7-21.9-55.7-50.1c-5.2 1.4-10.7 2.1-16.3 2.1c-35.3 0-64-28.7-64-64c0-7.4 1.3-14.6 3.6-21.2C21.4 367.4 0 338.2 0 304c0-33.3 20.4-62 49.9-74.3C45 220.7 42.6 210.7 42.6 200c0-38.3 27.8-70.2 64.4-76.5C107 123.5 107 120 107 116.6C107 94.1 125.1 76 147.6 76c2.2 0 4.3.2 6.4.5C156 35.8 168.7 0 184 0zm144 0c15.3 0 28 35.8 30 76.5c2.1-.3 4.3-.5 6.4-.5C386.9 76 405 94.1 405 116.6c0 3.4 0 6.9 0 6.9C441.6 129.8 469.4 161.7 469.4 200c0 10.7-2.4 20.7-6.9 29.7C492.6 242 513 270.7 513 304c0 34.2-21.4 63.4-51.6 75.5c2.3 6.6 3.6 13.8 3.6 21.2c0 35.3-28.7 64-64 64c-5.6 0-11.1-.7-16.3-2.1C381.7 490.1 357.9 512 329 512c-30.9 0-56-25.1-56-56V56c0-30.9 25.1-56 56-56z"/></svg></div>
           <div class="module-info">
             <div class="module-code">D</div>
             <div class="module-name">마음 치유</div>
@@ -491,13 +533,14 @@ app.get('/', (c) => {
             <div class="md-solution"><i class="fas fa-cog"></i> <strong>솔루션:</strong> AI 감정분석·자살예방 경보·치매 인지훈련</div>
             <div class="md-effect"><i class="fas fa-chart-line"></i> <strong>기대효과:</strong> 고위험군 조기발견 +50%</div>
             <div class="md-budget"><i class="fas fa-won-sign"></i> <strong>4년 예산(인구 10만 기준):</strong> 23억</div>
+            <img src="/static/images/mod-mental-health.jpg" alt="마음 치유 AI" class="md-img">
           </div>
         </div>
       </div>
 
       <div class="module-card" onclick="toggleModule('mod-e')" id="card-e">
         <div class="module-card-header">
-          <div class="module-icon mod-e-color"><i class="fas fa-heartbeat"></i></div>
+          <div class="module-icon mod-e-color"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="20" height="20" fill="white"><path d="M228.3 469.1L47.6 288.4c-4.2-4.2-6.6-9.9-6.6-15.8v-19.1c0-26.5 21.5-48 48-48H95.4c-5.1 6.2-7.4 14.2-5.2 22.4l9.9 39.8c2.1 8.5 9.1 14.2 17.8 14.2s15.7-5.8 17.8-14.2l19.8-79.3c2.6-10.4 12-17.5 22.8-17.5s20.2 7.2 22.8 17.5l17.7 70.9c2.1 8.4 9.1 14.3 17.8 14.3h114.3c21.4 0 40.8 11.5 51.6 30.1L256 480l-27.7-10.9zM464 256H416V80c0-26.5-21.5-48-48-48H144c-26.5 0-48 21.5-48 48v66.8l-17.1-68.5C73.1 57.2 48.9 40 22.1 40H16C7.2 40 0 47.2 0 56s7.2 16 16 16h6.1c15.2 0 28.4 10.3 32.2 25l20.5 82 20.5 82L80 288v16c0 8.8 7.2 16 16 16h32v144c0 26.5 21.5 48 48 48h188.7l-23.8-9.4C303.8 494.8 288 476.7 288 456V288H240v-32h7.3c0-11.5 0-23 0-34.6L232.8 168c-1.2-4.7-5.5-8-10.3-8H218.2l-.7-.5-7.5 29.9c-4.4 17.7-20.6 30.1-38.7 30.1s-34.3-12.4-38.7-30.1l-7.3-29.2c-5.2-20.9 10.6-41.2 32.1-41.2h8c9.7 0 18.6 5.1 23.6 13.4l3.8-15.2c4.3-17.4 20.3-29.6 38.2-29.6h62.5c17.9 0 33.9 12.2 38.2 29.6l5.2 20.6c5-8.4 14-13.6 23.8-13.6h8c21.5 0 37.3 20.3 32.1 41.2l-19.7 79-19.7 79c-4.3 17.4-20.4 29.6-38.3 29.6h-4.7c5.3 9.4 8.3 20.2 8.3 31.4V368h32c8.8 0 16-7.2 16-16v-96h48c26.5 0 48-21.5 48-48v-4c0-26.5-21.5-48-48-48z"/></svg></div>
           <div class="module-info">
             <div class="module-code">E</div>
             <div class="module-name">건강 지킴이</div>
@@ -511,14 +554,14 @@ app.get('/', (c) => {
             <div class="md-solution"><i class="fas fa-cog"></i> <strong>솔루션:</strong> 웨어러블 만성질환 모니터링·복약관리·검진 AI</div>
             <div class="md-effect"><i class="fas fa-chart-line"></i> <strong>기대효과:</strong> 응급실 –20%, 복약순응 +30%</div>
             <div class="md-budget"><i class="fas fa-won-sign"></i> <strong>4년 예산(인구 10만 기준):</strong> 24.5억</div>
-            <img src="/static/images/vision-care.jpg" alt="건강 모니터링" class="md-img">
+            <img src="/static/images/mod-health-care.jpg" alt="건강 모니터링" class="md-img">
           </div>
         </div>
       </div>
 
       <div class="module-card" onclick="toggleModule('mod-f')" id="card-f">
         <div class="module-card-header">
-          <div class="module-icon mod-f-color"><i class="fas fa-child"></i></div>
+          <div class="module-icon mod-f-color"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 512" width="16" height="22" fill="white"><path d="M160 48a48 48 0 1 1 96 0 48 48 0 1 1 -96 0zM126.5 199.3c-1 .4-1.9 .8-2.9 1.2l-8 3.5c-16.4 7.3-29 21.2-34.7 38.2l-2.6 7.8c-5.6 16.8-23.7 25.8-40.5 20.2s-25.8-23.7-20.2-40.5l2.6-7.8c11.4-34.1 36.6-61.9 69.4-76.5l8-3.5c20.8-9.2 43.3-14 66.1-14c44.6 0 84.8 26.8 101.9 67.9L281 232.7l21.4 10.7c15.8 7.9 22.2 27.1 14.3 42.9s-27.1 22.2-42.9 14.3L247 287.3c-10.3-5.2-18.4-13.8-22.8-24.5l-9.6-23-19.3 65.5 49.5 54c5.4 5.9 8.2 13.6 8.2 21.5l0 80c0 17.7-14.3 32-32 32s-32-14.3-32-32l0-71.6-28.6-31.2-21.9 74.3c-4.7 16-21.4 25.4-37.5 20.7S73 455.1 77.7 439l35.9-121.9L92.7 296c-3.4-3.7-5.9-8.1-7.3-12.9L72 232l-18 54.1C48.4 303 30.5 312.8 13.6 307.1S-11 283.7-5.3 266.8L12 214.6c7.8-23.6 27.5-41.2 51.9-46.7l32.4-7.4 30.2 38.8zM312 384H296V256H312c13.3 0 24 10.7 24 24V360c0 13.3-10.7 24-24 24z"/></svg></div>
           <div class="module-info">
             <div class="module-code">F</div>
             <div class="module-name">아이 돌봄</div>
@@ -539,7 +582,7 @@ app.get('/', (c) => {
 
       <div class="module-card" onclick="toggleModule('mod-g')" id="card-g">
         <div class="module-card-header">
-          <div class="module-icon mod-g-color"><i class="fas fa-fire-extinguisher"></i></div>
+          <div class="module-icon mod-g-color"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="20" height="20" fill="white"><path d="M176 24c0-13.3-10.7-24-24-24s-24 10.7-24 24v8H112C85.5 32 64 53.5 64 80v32c0 26.5 21.5 48 48 48h16v24c0 .3 0 .5 0 .8L26.6 246.8C10.5 260.3 0 280.6 0 303.2V464c0 26.5 21.5 48 48 48h32c26.5 0 48-21.5 48-48V320h96V464c0 26.5 21.5 48 48 48h32c26.5 0 48-21.5 48-48V303.2c0-22.6-10.5-42.9-26.6-56.4L224 184.8c0-.3 0-.5 0-.8V160h16c26.5 0 48-21.5 48-48V80c0-26.5-21.5-48-48-48H224V24c0-13.3-10.7-24-24-24s-24 10.7-24 24v8H176V24zM272 96v16H112V96H272zm160 96a16 16 0 1 1 32 0 16 16 0 1 1 -32 0zm-48-32a16 16 0 1 1 32 0 16 16 0 1 1 -32 0zm48 80a16 16 0 1 1 32 0 16 16 0 1 1 -32 0z"/></svg></div>
           <div class="module-info">
             <div class="module-code">G</div>
             <div class="module-name">재난 예보</div>
@@ -560,7 +603,7 @@ app.get('/', (c) => {
 
       <div class="module-card" onclick="toggleModule('mod-h')" id="card-h">
         <div class="module-card-header">
-          <div class="module-icon mod-h-color"><i class="fas fa-store"></i></div>
+          <div class="module-icon mod-h-color"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 616 512" width="22" height="20" fill="white"><path d="M0 24C0 10.7 10.7 0 24 0H616c13.3 0 24 10.7 24 24s-10.7 24-24 24H24C10.7 48 0 37.3 0 24zM0 488c0-13.3 10.7-24 24-24H616c13.3 0 24 10.7 24 24s-10.7 24-24 24H24c-13.3 0-24-10.7-24-24zM80 96H560V416H80V96zM192 288H448V416H192V288zm0-96H448v64H192V192z"/></svg></div>
           <div class="module-info">
             <div class="module-code">H</div>
             <div class="module-name">골목경제</div>
@@ -581,7 +624,7 @@ app.get('/', (c) => {
 
       <div class="module-card" onclick="toggleModule('mod-i')" id="card-i">
         <div class="module-card-header">
-          <div class="module-icon mod-i-color"><i class="fas fa-tractor"></i></div>
+          <div class="module-icon mod-i-color"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 512" width="22" height="18" fill="white"><path d="M16 0H304c8.8 0 16 7.2 16 16V256H16C7.2 256 0 248.8 0 240V16C0 7.2 7.2 0 16 0zM0 288H320V480c0 17.7-14.3 32-32 32H64c-17.7 0-32-14.3-32-32V432H16c-8.8 0-16-7.2-16-16V304c0-8.8 7.2-16 16-16zM368 0c-8.8 0-16 7.2-16 16V512h32V288h112l0 224h32V16c0-8.8-7.2-16-16-16H368zM576 288v224h48c8.8 0 16-7.2 16-16V304c0-8.8-7.2-16-16-16H576zM192 384a64 64 0 1 0 0 128 64 64 0 1 0 0-128z"/></svg></div>
           <div class="module-info">
             <div class="module-code">I</div>
             <div class="module-name">귀농귀촌</div>
@@ -602,7 +645,7 @@ app.get('/', (c) => {
 
       <div class="module-card" onclick="toggleModule('mod-j')" id="card-j">
         <div class="module-card-header">
-          <div class="module-icon mod-j-color"><i class="fas fa-leaf"></i></div>
+          <div class="module-icon mod-j-color"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="20" height="20" fill="white"><path d="M272 96c-78.6 0-145.1 51.5-167.7 122.5c33.6-17 71.5-26.5 111.7-26.5h88c8.8 0 16 7.2 16 16s-7.2 16-16 16H288 216s0 0 0 0c-80.3 0-145.5 64.3-147.9 144H64c-8.8 0-16 7.2-16 16s7.2 16 16 16h4.2c6 34.4 26.6 64.1 55.1 82.9c-.6 3.6-1.4 7.1-2.5 10.7l-12.9 43c-2.8 9.5 6.9 18.2 16 14.4l168-72c14.1-6 25.3-17.4 31.4-31.6L334.9 288H364.5L376 320h64l-14.5-43.1c22.6-17.4 39.1-42.5 44.8-71.8l0-.1H480c8.8 0 16-7.2 16-16s-7.2-16-16-16H474.2C449.6 95.2 366.1 32 272 32h0c0 0 0 0 0 0l0 64z"/></svg></div>
           <div class="module-info">
             <div class="module-code">J</div>
             <div class="module-name">환경 파수꾼</div>
@@ -616,6 +659,7 @@ app.get('/', (c) => {
             <div class="md-solution"><i class="fas fa-cog"></i> <strong>솔루션:</strong> 대기·수질 IoT·폐기물 스마트관리·탄소계량</div>
             <div class="md-effect"><i class="fas fa-chart-line"></i> <strong>기대효과:</strong> 위반 –40%, 수거비 –20%</div>
             <div class="md-budget"><i class="fas fa-won-sign"></i> <strong>4년 예산(인구 10만 기준):</strong> 20억</div>
+            <img src="/static/images/mod-environment.jpg" alt="환경 모니터링 AI" class="md-img">
           </div>
         </div>
       </div>
@@ -920,7 +964,7 @@ app.get('/', (c) => {
     </div>
     <div class="members-cta">
       <p>우리 기업 솔루션을 228개 지자체에 연결하세요</p>
-      <a href="/survey" class="btn-survey" onclick="trackEvent('survey_cta_click','members_section')">
+      <a href="https://forms.gle/GOOGLE_FORM_ID" target="_blank" rel="noopener" class="btn-survey" onclick="trackEvent('survey_cta_click','members_section')">
         <i class="fas fa-clipboard-list"></i>
         수요조사 참여하기
       </a>
@@ -989,14 +1033,13 @@ app.get('/', (c) => {
 <footer class="footer">
   <div class="footer-inner">
     <div class="footer-logo">
-      <span class="logo-badge">AI</span>
-      <span>한국인공지능협회</span>
+      <img src="/static/images/koraia-logo-color.png" alt="한국인공지능협회" class="footer-logo-img">
     </div>
     <div class="footer-links">
       <a href="#">개인정보처리방침</a>
       <a href="#">이용약관</a>
       <a href="/brief-request">브리프 요청</a>
-      <a href="/survey">수요조사</a>
+      <a href="https://forms.gle/GOOGLE_FORM_ID" target="_blank" rel="noopener">수요조사</a>
     </div>
     <p class="footer-copy">© 2026 한국인공지능협회. All rights reserved.</p>
   </div>
@@ -1067,15 +1110,14 @@ app.get('/brief-request', (c) => {
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>맞춤 브리프 요청 | 2026 지방선거 AI 공약 백서</title>
   <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
-  <link href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css" rel="stylesheet">
+  <link href="/static/fa/css/all.min.css?v=640" rel="stylesheet">
   <link rel="stylesheet" href="/static/style.css">
 </head>
 <body class="sub-page">
 <nav class="navbar" id="navbar">
   <div class="nav-inner">
     <a href="/" class="nav-logo">
-      <span class="logo-badge">AI</span>
-      <span class="logo-text">한국인공지능협회</span>
+      <img src="/static/images/koraia-logo-color.png" alt="한국인공지능협회" class="nav-logo-img">
     </a>
     <a href="/" class="nav-back"><i class="fas fa-arrow-left"></i> 메인으로</a>
   </div>
@@ -1135,54 +1177,35 @@ app.get('/brief-request', (c) => {
 
       <div class="bf-section">
         <h3><i class="fas fa-map-marked-alt"></i> 대상 지자체</h3>
-        <div class="form-group">
-          <label>대상 지자체 <span class="req">*</span></label>
-          <select id="bf-region" required>
-            <option value="">228개 기초지자체 중 선택</option>
-            <optgroup label="서울특별시">
-              <option>서울 종로구</option><option>서울 중구</option><option>서울 용산구</option>
-              <option>서울 성동구</option><option>서울 광진구</option><option>서울 동대문구</option>
-              <option>서울 중랑구</option><option>서울 성북구</option><option>서울 강북구</option>
-              <option>서울 도봉구</option><option>서울 노원구</option><option>서울 은평구</option>
-              <option>서울 서대문구</option><option>서울 마포구</option><option>서울 양천구</option>
-              <option>서울 강서구</option><option>서울 구로구</option><option>서울 금천구</option>
-              <option>서울 영등포구</option><option>서울 동작구</option><option>서울 관악구</option>
-              <option>서울 서초구</option><option>서울 강남구</option><option>서울 송파구</option><option>서울 강동구</option>
-            </optgroup>
-            <optgroup label="부산광역시">
-              <option>부산 중구</option><option>부산 서구</option><option>부산 동구</option>
-              <option>부산 영도구</option><option>부산 부산진구</option><option>부산 동래구</option>
-              <option>부산 남구</option><option>부산 북구</option><option>부산 해운대구</option>
-              <option>부산 사하구</option><option>부산 금정구</option><option>부산 강서구</option>
-              <option>부산 연제구</option><option>부산 수영구</option><option>부산 사상구</option><option>부산 기장군</option>
-            </optgroup>
-            <optgroup label="경기도">
-              <option>수원시</option><option>성남시</option><option>의정부시</option><option>안양시</option>
-              <option>부천시</option><option>광명시</option><option>평택시</option><option>동두천시</option>
-              <option>안산시</option><option>고양시</option><option>과천시</option><option>구리시</option>
-              <option>남양주시</option><option>오산시</option><option>시흥시</option><option>군포시</option>
-              <option>의왕시</option><option>하남시</option><option>용인시</option><option>파주시</option>
-              <option>이천시</option><option>안성시</option><option>김포시</option><option>화성시</option>
-              <option>광주시</option><option>양주시</option><option>포천시</option><option>여주시</option>
-              <option>연천군</option><option>가평군</option><option>양평군</option>
-            </optgroup>
-            <optgroup label="그 외 지역">
-              <option>대구광역시 (구 선택 필요)</option>
-              <option>인천광역시 (구 선택 필요)</option>
-              <option>광주광역시 (구 선택 필요)</option>
-              <option>대전광역시 (구 선택 필요)</option>
-              <option>울산광역시 (구 선택 필요)</option>
-              <option>세종특별자치시</option>
-              <option>강원도 (시·군 선택 필요)</option>
-              <option>충청북도 (시·군 선택 필요)</option>
-              <option>충청남도 (시·군 선택 필요)</option>
-              <option>전라북도 (시·군 선택 필요)</option>
-              <option>전라남도 (시·군 선택 필요)</option>
-              <option>경상북도 (시·군 선택 필요)</option>
-              <option>경상남도 (시·군 선택 필요)</option>
-              <option>제주특별자치도</option>
-            </optgroup>
-          </select>
+        <div class="region-row">
+          <div class="form-group">
+            <label>시·도 <span class="req">*</span></label>
+            <select id="bf-sido" required onchange="updateSigunguHint(this.value)">
+              <option value="">시·도 선택</option>
+              <option value="서울특별시">서울특별시</option>
+              <option value="부산광역시">부산광역시</option>
+              <option value="대구광역시">대구광역시</option>
+              <option value="인천광역시">인천광역시</option>
+              <option value="광주광역시">광주광역시</option>
+              <option value="대전광역시">대전광역시</option>
+              <option value="울산광역시">울산광역시</option>
+              <option value="세종특별자치시">세종특별자치시</option>
+              <option value="경기도">경기도</option>
+              <option value="강원특별자치도">강원특별자치도</option>
+              <option value="충청북도">충청북도</option>
+              <option value="충청남도">충청남도</option>
+              <option value="전북특별자치도">전북특별자치도</option>
+              <option value="전라남도">전라남도</option>
+              <option value="경상북도">경상북도</option>
+              <option value="경상남도">경상남도</option>
+              <option value="제주특별자치도">제주특별자치도</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label>시·군·구 <span class="req">*</span></label>
+            <input type="text" id="bf-sigungu" placeholder="예) 수원시, 종로구, 의성군" required>
+            <p class="field-hint" id="bf-sigungu-hint">시·도 선택 후 해당 시·군·구명을 직접 입력해주세요.</p>
+          </div>
         </div>
       </div>
 
@@ -1228,19 +1251,51 @@ app.get('/brief-request', (c) => {
 <footer class="footer">
   <div class="footer-inner">
     <div class="footer-logo">
-      <span class="logo-badge">AI</span>
-      <span>한국인공지능협회</span>
+      <img src="/static/images/koraia-logo-color.png" alt="한국인공지능협회" class="footer-logo-img">
     </div>
     <p class="footer-copy">© 2026 한국인공지능협회 · policy@koraia.org · 02-713-4800</p>
   </div>
 </footer>
+<script>
+function updateSigunguHint(sido) {
+  const hint = document.getElementById('bf-sigungu-hint');
+  const input = document.getElementById('bf-sigungu');
+  if (!hint || !input) return;
+  const hints = {
+    '서울특별시': '예) 종로구, 강남구, 마포구 등 25개 자치구 중 입력',
+    '부산광역시': '예) 해운대구, 사하구, 기장군 등 16개 구·군 중 입력',
+    '대구광역시': '예) 중구, 달서구, 달성군 등 8개 구·군 중 입력',
+    '인천광역시': '예) 남동구, 연수구, 강화군 등 10개 구·군 중 입력',
+    '광주광역시': '예) 동구, 서구, 북구 등 5개 자치구 중 입력',
+    '대전광역시': '예) 유성구, 서구, 대덕구 등 5개 자치구 중 입력',
+    '울산광역시': '예) 남구, 북구, 울주군 등 5개 구·군 중 입력',
+    '세종특별자치시': '세종특별자치시는 단일 기초지자체입니다.',
+    '경기도': '예) 수원시, 성남시, 용인시 등 31개 시·군 중 입력',
+    '강원특별자치도': '예) 춘천시, 강릉시, 횡성군 등 18개 시·군 중 입력',
+    '충청북도': '예) 청주시, 충주시, 보은군 등 11개 시·군 중 입력',
+    '충청남도': '예) 천안시, 아산시, 홍성군 등 15개 시·군 중 입력',
+    '전북특별자치도': '예) 전주시, 익산시, 고창군 등 14개 시·군 중 입력',
+    '전라남도': '예) 목포시, 여수시, 순천시 등 22개 시·군 중 입력',
+    '경상북도': '예) 포항시, 경주시, 안동시 등 23개 시·군 중 입력',
+    '경상남도': '예) 창원시, 진주시, 거제시 등 18개 시·군 중 입력',
+    '제주특별자치도': '예) 제주시, 서귀포시 중 입력',
+  };
+  hint.textContent = hints[sido] || '시·도 선택 후 해당 시·군·구명을 직접 입력해주세요.';
+  input.placeholder = sido ? '시·군·구명 직접 입력' : '예) 수원시, 종로구, 의성군';
+}
+</script>
 <script src="/static/app.js"></script>
 </body>
 </html>`)
 })
 
-// Survey page
+// Survey page - 구글 폼으로 리다이렉트
 app.get('/survey', (c) => {
+  return c.redirect('https://forms.gle/GOOGLE_FORM_ID', 302)
+})
+
+// Survey page (legacy - kept for reference)
+app.get('/survey-legacy', (c) => {
   return c.html(`<!DOCTYPE html>
 <html lang="ko">
 <head>
@@ -1248,15 +1303,14 @@ app.get('/survey', (c) => {
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>회원기업 수요조사 | 2026 지방선거 AI 공약 백서</title>
   <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
-  <link href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css" rel="stylesheet">
+  <link href="/static/fa/css/all.min.css?v=640" rel="stylesheet">
   <link rel="stylesheet" href="/static/style.css">
 </head>
 <body class="sub-page">
 <nav class="navbar" id="navbar">
   <div class="nav-inner">
     <a href="/" class="nav-logo">
-      <span class="logo-badge">AI</span>
-      <span class="logo-text">한국인공지능협회</span>
+      <img src="/static/images/koraia-logo-color.png" alt="한국인공지능협회" class="nav-logo-img">
     </a>
     <a href="/" class="nav-back"><i class="fas fa-arrow-left"></i> 메인으로</a>
   </div>
@@ -1329,7 +1383,7 @@ app.get('/survey', (c) => {
 </div>
 <footer class="footer">
   <div class="footer-inner">
-    <div class="footer-logo"><span class="logo-badge">AI</span><span>한국인공지능협회</span></div>
+    <div class="footer-logo"><img src="/static/images/koraia-logo-color.png" alt="한국인공지능협회" class="footer-logo-img"></div>
     <p class="footer-copy">© 2026 한국인공지능협회 · policy@koraia.org · 02-713-4800</p>
   </div>
 </footer>

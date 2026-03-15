@@ -9,6 +9,7 @@
     "cf-typegen": "wrangler types --env-interface CloudflareBindings"
   },
   "dependencies": {
+    "@fortawesome/fontawesome-free": "^6.4.0",
     "hono": "^4.12.5"
   },
   "devDependencies": {

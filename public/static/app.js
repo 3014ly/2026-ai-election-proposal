@@ -125,12 +125,14 @@ async function submitBrief(event) {
   const org = document.getElementById('bf-org')?.value;
   const email = document.getElementById('bf-email')?.value;
   const phone = document.getElementById('bf-phone')?.value;
-  const region = document.getElementById('bf-region')?.value;
+  const sido = document.getElementById('bf-sido')?.value;
+  const sigungu = document.getElementById('bf-sigungu')?.value?.trim();
+  const region = sido && sigungu ? `${sido} ${sigungu}` : (sido || sigungu || '');
   const memo = document.getElementById('bf-memo')?.value;
   const privacy = document.getElementById('bf-privacy')?.checked;
 
-  if (!name || !role || !org || !email || !region || !privacy) {
-    showToast('필수 항목을 모두 입력해 주세요.', 'error');
+  if (!name || !role || !org || !email || !sido || !sigungu || !privacy) {
+    showToast('필수 항목을 모두 입력해 주세요. (시·도 및 시·군·구 필수)', 'error');
     return;
   }
 
